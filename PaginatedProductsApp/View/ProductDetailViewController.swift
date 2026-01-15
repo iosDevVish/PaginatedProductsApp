@@ -9,13 +9,12 @@ import UIKit
 
 final class ProductDetailViewController: UIViewController {
 
-    var product: product!
-
     @IBOutlet weak var productDescription: UILabel!
+    
+    var product: product!
 
     override func viewDidLoad() {
         super.viewDidLoad()
-
         view.backgroundColor = .systemBackground
         productDescription.text = product.title
     }

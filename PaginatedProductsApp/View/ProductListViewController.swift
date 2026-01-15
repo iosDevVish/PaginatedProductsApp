@@ -10,17 +10,15 @@ import UIKit
 final class ProductListViewController: UIViewController {
     
     @IBOutlet weak var tableView: UITableView!
+    
     private let spinner = UIActivityIndicatorView(style: .large)
     
     private let viewModel = ProductListViewModel()
     
     override func viewDidLoad() {
         super.viewDidLoad()
-        
-        
         setupTable()
         bind()
-        
         viewModel.loadInitial()
     }
     
